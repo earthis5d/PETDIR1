@@ -1,0 +1,5 @@
+{
+  "name": "Paws & Home",
+  "description": "A pet adoption directory connecting shelters with forever homes. Shelters can manage listings, and the public can browse and filter available pets.",
+  "requestFramePermissions": []
+}
